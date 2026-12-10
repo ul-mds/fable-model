@@ -27,6 +27,7 @@ classifiers = [
 keywords = ["record linkage", "privacy", "bloom filter"]
 
 [project.urls]
+homepage = "https://github.com/ul-mds/fable"
 repository = "https://github.com/ul-mds/fable-model"
 
 [tool.poetry]
